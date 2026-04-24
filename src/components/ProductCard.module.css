@@ -1,0 +1,190 @@
+.card {
+  background-color: var(--c-card);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--c-border);
+  transition: all var(--transition);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--c-accent);
+}
+
+.imgWrap {
+  position: relative;
+  height: 220px;
+  background-color: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 1rem;
+}
+
+.img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.card:hover .img {
+  transform: scale(1.08);
+}
+
+.badge {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  background-color: var(--c-danger);
+  color: white;
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius-sm);
+  z-index: 10;
+}
+
+.wishlistBtn {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  background-color: white;
+  color: #94a3b8;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+  z-index: 10;
+  transition: all var(--transition);
+}
+
+.wishlistBtn:hover {
+  color: var(--c-danger);
+  transform: scale(1.1);
+}
+
+.wishlistActive {
+  color: var(--c-danger) !important;
+}
+
+.info {
+  padding: 1rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.brand {
+  font-size: 0.7rem;
+  color: var(--c-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--c-text);
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  height: 2.5rem;
+}
+
+.stars {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.rating {
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-left: 0.25rem;
+}
+
+.reviews {
+  font-size: 0.7rem;
+  color: var(--c-text-muted);
+  margin-left: 0.25rem;
+}
+
+.priceSection {
+  margin-top: auto;
+}
+
+.price {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--c-text);
+}
+
+.price sup {
+  font-size: 0.75rem;
+  vertical-align: super;
+  margin-right: 2px;
+}
+
+.original {
+  font-size: 0.8rem;
+  color: var(--c-text-muted);
+  text-decoration: line-through;
+  margin-left: 0.5rem;
+}
+
+.discount {
+  font-size: 0.75rem;
+  color: var(--c-success);
+  font-weight: 700;
+  margin-left: 0.5rem;
+}
+
+.actions {
+  padding: 0.75rem 1rem 1rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.addBtn {
+  flex: 1;
+  background-color: var(--c-accent);
+  color: var(--c-primary);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.6rem;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.addBtn:hover {
+  background-color: var(--c-accent-hover);
+}
+
+.viewBtn {
+  padding: 0.6rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--c-bg);
+  color: var(--c-text);
+}
+
+.viewBtn:hover {
+  background-color: var(--c-border);
+}
